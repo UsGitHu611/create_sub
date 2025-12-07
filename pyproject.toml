@@ -1,0 +1,19 @@
+[project]
+name = "create_sub"
+version = "0.1.0"
+description = "Create subtitles from audio files"
+authors = ["Your Name <vladislavtihonov790@email.com>"]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "deep-translator",
+    "webvtt-py",
+    "yt-dlp",
+    "torch",
+    "openai-whisper",
+    "validators",
+]
+
+[project.scripts]
+create_sub = "main:main"
